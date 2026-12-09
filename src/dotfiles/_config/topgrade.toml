@@ -21,9 +21,6 @@ disable = [
 # Run specific steps - same options as the command line flag
 #only = ["system", "emacs"]
 
-# Do not ask to retry failed steps (default: false)
-no_retry = true
-
 # Run inside tmux
 #run_in_tmux = true
 
