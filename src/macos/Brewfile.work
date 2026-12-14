@@ -751,8 +751,6 @@ cask "signal"
 cask "slack"
 # Sets a minimum speed for built-in fans
 cask "smcfancontrol"
-# Create, edit, browse SQLite databases
-cask "sqlitestudio"
 # Application for inspecting installer packages
 cask "suspicious-package"
 # Tool to explore all the running tasks (processes)
