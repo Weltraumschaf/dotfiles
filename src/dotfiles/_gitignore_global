@@ -182,3 +182,6 @@ stash/
 
 **/.claude/settings.local.json
 **/.claude/.cc-writes/
+
+# direnv cache files
+.direnv/
